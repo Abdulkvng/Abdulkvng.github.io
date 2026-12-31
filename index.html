@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open source by Abdulrahman Sadiq (Abdulkvng)</title>
+  <meta name="author" content="Abdulrahman Sadiq" />
+  <meta name="description" content="Open source projects by Abdulrahman Sadiq (Abdul Sadiq, @Abdulkvng on GitHub): StackSense, Lingo, a research agent and more, with code and install commands." />
+  <link rel="canonical" href="https://abdulkvng.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abdulkvng.github.io/" />
+  <meta property="og:title" content="Open source by Abdulrahman Sadiq" />
+  <meta property="og:description" content="Open source projects by Abdulrahman Sadiq (Abdul Sadiq, @Abdulkvng on GitHub): StackSense, Lingo, a research agent and more, with code and install commands." />
+  <meta property="og:image" content="https://kvng.dev/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://kvng.dev/#person",
+      "name": "Abdulrahman Sadiq",
+      "alternateName": [
+        "Abdul Sadiq",
+        "Abdulkvng"
+      ],
+      "url": "https://kvng.dev/",
+      "image": "https://kvng.dev/abdulrahman-sadiq.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/abdulrahman-sadiq/",
+        "https://github.com/Abdulkvng",
+        "https://x.com/Kvnggg101"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "url": "https://abdulkvng.github.io/",
+      "name": "Open source by Abdulrahman Sadiq",
+      "author": {
+        "@id": "https://kvng.dev/#person"
+      },
+      "hasPart": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "StackSense",
+          "codeRepository": "https://github.com/Abdulkvng/stacksense",
+          "programmingLanguage": "Python",
+          "description": "Tracks the cost, tokens and latency of every LLM call across 39 providers. It wraps the AI clients you already use and stores the data in SQLite or PostgreSQL.",
+          "author": {
+            "@id": "https://kvng.dev/#person"
+          }
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Lingo",
+          "codeRepository": "https://github.com/Abdulkvng/Lingo",
+          "programmingLanguage": "TypeScript",
+          "description": "AI speech coach on the web. Speak for a minute and get scored on grammar, pronunciation, fluency, vocabulary and clarity. The scoring tests are in the repo.",
+          "author": {
+            "@id": "https://kvng.dev/#person"
+          }
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Lingo for iOS",
+          "codeRepository": "https://github.com/Abdulkvng/lingo-ai",
+          "programmingLanguage": "Swift",
+          "description": "SwiftUI app for speaking practice in any language, with an Express backend and Gemini scoring.",
+          "author": {
+            "@id": "https://kvng.dev/#person"
+          }
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Research agent",
+          "codeRepository": "https://github.com/Abdulkvng/research-agent",
+          "programmingLanguage": "Python",
+          "description": "Reads web articles and PDFs, summarizes them and answers questions about them, using ChromaDB for search.",
+          "author": {
+            "@id": "https://kvng.dev/#person"
+          }
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "URL shortener",
+          "codeRepository": "https://github.com/Abdulkvng/url-shortener-backend",
+          "programmingLanguage": "Python",
+          "description": "Small Flask and Redis service that runs in Docker.",
+          "author": {
+            "@id": "https://kvng.dev/#person"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="icon" type="image/png" href="/crown.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --font: 'DM Mono', ui-monospace, monospace;
+      --display: 'Instrument Serif', Georgia, serif;
+      --company-font: 'Syne', sans-serif;
+      --bg: #ffffff;
+      --ink: #0a0a0a;
+      --mute: #6b6b6b;
+      --faint: #a6a6a6;
+      --rule: #ececec;
+      --hover: #f6f6f6;
+      --silver: linear-gradient(100deg, #8e8e8e 0%, #d9d9d9 22%, #9a9a9a 42%, #ececec 60%, #8a8a8a 82%, #c4c4c4 100%);
+      --silver-line: linear-gradient(90deg, rgba(0, 0, 0, 0), #cfcfcf 25%, #f0f0f0 50%, #cfcfcf 75%, rgba(0, 0, 0, 0));
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font);
+      font-size: 13px;
+      line-height: 1.8;
+      letter-spacing: 0.01em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid #d4d4d4;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    a:hover {
+      border-color: var(--ink);
+    }
+
+    a:focus-visible {
+      outline: 1px dashed var(--ink);
+      outline-offset: 3px;
+    }
+
+    main {
+      max-width: 660px;
+      margin: 0 auto;
+      padding: 0 24px 96px;
+    }
+
+    /* ─── TOP ─── */
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      padding: 28px 0;
+      color: var(--faint);
+      font-size: 12px;
+    }
+
+    .top a {
+      border: none;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .top img {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* ─── HEADER ─── */
+    header {
+      padding: 72px 0 8px;
+    }
+
+    .who {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 1px solid var(--rule);
+    }
+
+    h1 {
+      font-family: var(--display);
+      font-size: 38px;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1;
+    }
+
+    h1 span {
+      background: var(--silver);
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: sheen 8s ease-in-out infinite;
+    }
+
+    @keyframes sheen {
+      50% {
+        background-position: 100% 0;
+      }
+    }
+
+    .tag {
+      color: var(--mute);
+      margin-top: 2px;
+    }
+
+    .bio {
+      margin-top: 14px;
+      color: var(--mute);
+    }
+
+    .bio b {
+      color: var(--ink);
+      font-weight: 400;
+    }
+
+    .now {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--ink);
+    }
+
+    /* logo and name stay together, set at the line's size */
+    .now-co {
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .now-co img {
+      width: 13px;
+      height: 13px;
+      margin: 0 4px 0 2px;
+      vertical-align: -2px;
+    }
+
+    .now-city {
+      color: var(--mute);
+    }
+
+
+    /* ─── SECTIONS ─── */
+    section {
+      margin-top: 48px;
+    }
+
+    h2 {
+      font-family: var(--display);
+      font-size: 23px;
+      font-weight: 400;
+      line-height: 1.2;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    h2::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--silver-line);
+    }
+
+    h2 small {
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--faint);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+
+    .links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    h1 span, h2 { background: linear-gradient(100deg, #17191c 0%, #4a4f56 28%, #a4a9b0 46%, #e4e6e9 50%, #a4a9b0 54%, #4a4f56 72%, #17191c 100%); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .portrait { display: block; width: 112px; height: 112px; border-radius: 50%; background: var(--hover); margin-bottom: 22px; }
+    section p { color: var(--mute); }
+    li { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
+    li b { font-weight: 400; }
+    li p { font-size: 11px; line-height: 1.6; }
+    li span { color: var(--mute); font-size: 10.5px; white-space: nowrap; }
+    h3 { font-size: 13px; font-weight: 400; margin-top: 14px; }
+    @media (max-width: 560px) { header { padding-top: 40px; } h1 { font-size: 34px; } }
+    @media (prefers-reduced-motion: reduce) { h1 span { animation: none; } }
+    pre { margin-top: 8px; font: inherit; font-size: 11px; color: var(--ink); background: var(--hover); padding: 6px 10px; overflow-x: auto; }
+    li div { min-width: 0; }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="top">
+      <a href="/"><img src="/crown.png" alt="" />Abdulkvng</a>
+      <nav class="links">
+        <a href="https://kvng.dev/" rel="me">kvng.dev</a>
+        <a href="https://kvng.dev/about/">About</a>
+        <a href="https://github.com/Abdulkvng" rel="me">GitHub</a>
+        <a href="https://www.linkedin.com/in/abdulrahman-sadiq/" rel="me">LinkedIn</a>
+      </nav>
+    </div>
+
+    <header>
+      <img class="portrait" src="/abdulrahman-sadiq.jpg" width="112" height="112" alt="Abdulrahman Sadiq, also known as Abdul Sadiq" />
+      <h1><span>Open source by Abdulrahman Sadiq</span></h1>
+      <p class="bio">The public code of Abdulrahman (Abdul) Sadiq, <a href="https://github.com/Abdulkvng">@Abdulkvng</a> on GitHub. Mostly tools for building with language models. His full portfolio is at <a href="https://kvng.dev/">kvng.dev</a>.</p>
+    </header>
+
+    <section>
+      <h2>Repositories</h2>
+      <ul>
+        <li><div><a href="https://github.com/Abdulkvng/stacksense">StackSense</a> · <a href="https://stacksense.xyz/">site</a><p>Tracks the cost, tokens and latency of every LLM call across 39 providers. It wraps the AI clients you already use and stores the data in SQLite or PostgreSQL.</p><pre>pip install stacksense</pre></div><span>Python</span></li>
+        <li><div><a href="https://github.com/Abdulkvng/Lingo">Lingo</a> · <a href="https://lingo-kvng.vercel.app/">site</a><p>AI speech coach on the web. Speak for a minute and get scored on grammar, pronunciation, fluency, vocabulary and clarity. The scoring tests are in the repo.</p></div><span>TypeScript</span></li>
+        <li><div><a href="https://github.com/Abdulkvng/lingo-ai">Lingo for iOS</a><p>SwiftUI app for speaking practice in any language, with an Express backend and Gemini scoring.</p></div><span>Swift</span></li>
+        <li><div><a href="https://github.com/Abdulkvng/research-agent">Research agent</a><p>Reads web articles and PDFs, summarizes them and answers questions about them, using ChromaDB for search.</p></div><span>Python</span></li>
+        <li><div><a href="https://github.com/Abdulkvng/url-shortener-backend">URL shortener</a><p>Small Flask and Redis service that runs in Docker.</p></div><span>Python</span></li>
+      </ul>
+    </section>
+  </main>
+</body>
+
+</html>
